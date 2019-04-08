@@ -12,4 +12,4 @@
 
 <h1> Objectives (Reid) </h1>
 
-• Work on completing at least one user story, more specifically the fourth
+• Work on completing at least one user story, more specifically the first one, which involves the CSS aspect of a website. Reid will work diligently and has committed much of his time on the aesthetics of the website, with the addition of a background image, unique and eye-opening color scheme, and a well-organized headquarters for different tweets from specific people. The completion of this user story will hopefully be the forward leap away from a 1980s website.
