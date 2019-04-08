@@ -24,4 +24,6 @@ User Story #9: As a news reporter, I need a "What's Trending," section to keep u
 
 User Story #10: As someone who wants to easily navigate the social media website, I need some kind of menu or navigation bar, that will escort you to a home page, your profile, or your alerts/messages, so I can keep up to date with everything pertaining to me, but also efficiently use my time on the site.
 
+User Story #11: As someone who is only interested by certain categories and subjects, I need a way of indicating my interests, and then receiving news about those few selected topics, and then receive information based on their posts, so I can constantly be informed of dates, events, and times.
+
 
