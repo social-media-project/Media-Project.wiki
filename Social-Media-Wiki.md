@@ -20,4 +20,6 @@ User Story #7: As a very social person, I need a messaging function, so that I c
 
 User Story #8: As a private person, I need the ability for only certain people to view my profile, tweets, and photos, to maintain a life only known to those close to me, so that I can keep certain information known to only those in my inner circle, and not the general public.
 
+User Story #9: As a news reporter, I need a "What's Trending," section to keep up to date with current events, so I can be punctual when reporting the news. This section would also inspire people to spread awareness about a cetain topic, or make an issue increasingly more prevalent in multiple communities, as a form of social media, it's success can be judged on it's ability for information to spread effectively.
+
 
