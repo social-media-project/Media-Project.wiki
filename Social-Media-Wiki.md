@@ -18,6 +18,6 @@ User Story #6: As a kind person, I need a method to display my admiration for a 
 
 User Story #7: As a very social person, I need a messaging function, so that I can easily communicate with someone else quickly and efficiently while browsing the social media website. As the name suggests, this is a "social," media website, so having the ability to interact with other users will be essential in guaranteeing its overall success and ease of use.
 
-User Story #8: As 
+User Story #8: As a private person, I need the ability for only certain people to view my profile, tweets, and photos, to maintain a life only known to those close to me, so that I can keep certain information known to only those in my inner circle, and not the general public.
 
 
