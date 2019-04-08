@@ -13,3 +13,13 @@
 <h1> Objectives (Reid) </h1>
 
 • Work on completing at least one user story, more specifically the first one, which involves the CSS aspect of a website. Reid will work diligently and has committed much of his time on the aesthetics of the website, with the addition of a background image, unique and eye-opening color scheme, and a well-organized headquarters for different tweets from specific people. The completion of this user story will hopefully be the forward leap away from a 1980s website.
+
+• If he finishes the first user story in a haste, Reid will continue working on the social media project and aims to comprehensively incorporate User Story #4, into our website, giving a profile for each user, with information about their education, date of birth, interests, hobbies, etc.
+
+• Reid, similar to Nick has also been tasked with troubleshooting and bug fixing, to minimize and hopefully eliminate all possible errors, that tamper with the functionality and features of our website. 
+
+<h1> Who Does What? </h1>
+
+Reid: Will continue to work on completing user stories
+
+Nick:
