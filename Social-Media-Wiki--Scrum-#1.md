@@ -2,14 +2,14 @@
 
 <h1> Objectives (Nick) </h1>
 
-• Work on completing the necessary wiki content for the first Scrum, including the photo of our standup, objectives for the future of our product, and assigning roles to each task. This requires jo
-'lm/
-• Create a burndown chart, and update frequently once a user story has been completed, showing the progress from the first to last scrum. 
+• Work on completing the necessary wiki content for the first Scrum, including the photo of our standup, objectives for the future of our product, and assigning roles to each task. This requires discussing our objectives and roles in the scrum and working as a pair to complete the goals for this scrum.
 
-• Continue working on CSS code, to further enhance and develop the aesthetics of the social media website. Involves adding background images, and researching for unique color schemes and design features to combine with the different functional components. 
+• Create a burndown chart, and update frequently once a user story has been completed, showing the progress from the first to last scrum. This will aid with creating a solution which our peers can follow, indicating the progress from each scrum, and the onerous journey that is a sprint.
+
+• Continue working on CSS code, to further enhance and develop the aesthetics of the social media website. Involves adding background images, and researching for unique color schemes and design features to combine with the different functional components. By researching the world wide web and not reinventing the wheel, we are making efficient use of our resources and create a multi-purpose website in a short span of time.
 
 • Troubleshoot the website, and also test for bugs which cause catastrophic failure to the website, work with Reid to resolve these errors through inspecting the page and exploring the console. By working as a unit with Reid, we are able to fully maximize our time and work efficiently to complete the most amount of user stories in the time we have.
 
 <h1> Objectives (Reid) </h1>
 
-• Work on completing at least one user story
+• Work on completing at least one user story, more specifically the fourth
