@@ -22,4 +22,6 @@ User Story #8: As a private person, I need the ability for only certain people t
 
 User Story #9: As a news reporter, I need a "What's Trending," section to keep up to date with current events, so I can be punctual when reporting the news. This section would also inspire people to spread awareness about a cetain topic, or make an issue increasingly more prevalent in multiple communities, as a form of social media, it's success can be judged on it's ability for information to spread effectively.
 
+User Story #10: As someone who wants to easily navigate the social media website, I need some kind of menu or navigation bar, that will escort you to a home page, your profile, or your alerts/messages, so I can keep up to date with everything pertaining to me, but also efficiently use my time on the site.
+
 
