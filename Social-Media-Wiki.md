@@ -10,9 +10,14 @@ User Story #2: As an egotistic person, I need an easy and appealing method to po
 
 User Story #3: As someone who loves keeping up to date with my friends' newest posts, I need a system which orders posts in chronological order by date and time, so that whenever I refresh my page it updates with the latest post, and I will never feel left out or unwanted again. 
 
-User Story #4: As a person who is interested in business opportunities including internships and full-time jobs, I need to have the ability to view  a customized profile regarding information about each user, so that I can build new and everlasting relationships online, and hopefully gain the necessary skills and tools to significantly benefit my future.
+User Story #4: As a person who is interested in business opportunities including internships and full-time jobs, I need to have the ability to view  a customized profile regarding information about each user, so that I can build new and everlasting relationships online, and hopefully gain the necessary skills and tools to significantly benefit my future. This involves creating sections, or tabs of information about each user.
 
 User Story #5: As a highly narcissistic individual, I require the ability to comment on someone's tweet/post, so that I can post an important opinion on another user's photo or belief. I also need this functionality in order to broadcast my ideas and advertise myself and be noticed for my work. 
 
+User Story #6: As a kind person, I need a method to display my admiration for a tweet, through a button, which will alert the user if I have liked, a comment, tweet or photo, giving them my personal praise. This will be implemented to provide users with the motivation to post frequently and build larger networks of people with interesting and thought-provoking tweets. 
+
+User Story #7: As a very social person, I need a messaging function, so that I can easily communicate with someone else quickly and efficiently while browsing the social media website. As the name suggests, this is a "social," media website, so having the ability to interact with other users will be essential in guaranteeing its overall success and ease of use.
+
+User Story #8: As 
 
 
