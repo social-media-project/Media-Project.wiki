@@ -22,4 +22,4 @@
 
 Reid: Will continue to work on completing User Story #1 and #4, in order to progress further onto other features, and which will accumulate to a finished product by the end of the last scrum. He offers a tremendous amount of hard work and effort into the project, and in addition, works to troubleshoot and fix any major bugs or glitches. He aims to finish the product by the 5th or 6th scrum and offer his time into completing the presentation.
 
-Nick: Is incessantly working on the completion of the wiki content, including information after each scrum, burndown chart, sprint retrospective, etc. Will work collaboratively with 
+Nick: Is incessantly working on the completion of the wiki content, including information after each scrum, burndown chart, sprint retrospective, etc. Will work collaboratively with Reid on the CSS portion of the website and will start work on the presentation, until Reid has completed the code.
