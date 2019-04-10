@@ -16,5 +16,20 @@
 
 • 
 
+<h1> Objectives Nick </h1>
+
+• Wiki work,
+
+• Burndown chart
+
+• Presentation
+
+• Troubleshoot/Bug fixing
+
+<h1> Objectives Reid </h1>
+
+• ddsadds
+
+
 
 
