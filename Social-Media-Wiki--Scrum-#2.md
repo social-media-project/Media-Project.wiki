@@ -11,3 +11,10 @@
 • The burndown chart has been updated constantly as Reid continues to complete user stories at an exceptional rate. In addition, his noticeable implementation of CSS is improving the appearance and aesthetics of the website, creating a better environment for our users.
 
 • The pair are equally contributing to troubleshooting the website, and looking for and fixing bugs and errors that negatively affect our website's performance and functionality. By working collaboratively, the pair can develop and continue to progress forward in completing user stories, eliminating the errors in order to continue to the next daunting task.
+
+<h1> Blocking Issues </h1>
+
+• 
+
+
+
