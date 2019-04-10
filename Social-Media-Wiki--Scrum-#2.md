@@ -2,6 +2,12 @@
 
 <h1> Review of Progress </h1>
 
-• Reid has made it possible to post pictures with a tweet, with all pictures having the same dimensions. The pictures are found above the avatar, and to the left of the message posted by the user. The layout and formatting is subject to change with constant updates.
+• Reid has made it possible to post pictures with a tweet, with all pictures having the same dimensions. The pictures are found above the avatar, and to the left of the message posted by the user. The layout and formatting are subject to change with constant updates.
 
-• The social media website also has  
+• The social media website also has timestamps for each tweet, featuring the specific date and time a picture, or message was posted. The timestamp displays the correct timezone, and the time on a 24-hour clock, directly beneath each message posted.
+
+• Nick has completed the wiki content, including the user stories, and necessary information for the first scrum. He has also begun work on the presentation, with information about the user stories and first scrum inputted, to further the overall progress of the project.
+
+• The burndown chart has been updated constantly as Reid continues to complete user stories at an exceptional rate. In addition, his noticeable implementation of CSS is improving the appearance and aesthetics of the website, creating a better environment for our users.
+
+• The pair are equally contributing to troubleshooting the website, and looking for and fixing bugs and errors that negatively affect our website's performance and functionality. By working collaboratively, the pair can develop and continue to progress forward in completing user stories, eliminating the errors in order to continue to the next daunting task.
