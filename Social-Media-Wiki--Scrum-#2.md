@@ -14,8 +14,8 @@
 
 <h1> Blocking Issues </h1>
 
-• 
-
+• The main text box was not appearing, as a result of an implemented button that could initiate the text box. With this issue, Reid was not able to move onto completing other user stories until a solution was eventually found.
+• A syntax error was prohibiting 
 <h1> Objectives Nick </h1>
 
 • Wiki work,
