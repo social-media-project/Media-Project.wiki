@@ -15,10 +15,12 @@
 <h1> Blocking Issues </h1>
 
 • The main text box was not appearing, as a result of an implemented button that could initiate the text box. With this issue, Reid was not able to move onto completing other user stories until a solution was eventually found.
-• A syntax error was prohibiting 
+
+• A syntax error was causing the importing image function to fail, but by inspecting the console, and referring back to the code, it was a simple fix that was preventing other user stories from being worked on.
+
 <h1> Objectives Nick </h1>
 
-• Wiki work,
+• Completion of wiki content, including a detailed plan and emphasis on the steps taken to complete the minimum viable product, for the last two scrums.  
 
 • Burndown chart
 
@@ -28,7 +30,8 @@
 
 <h1> Objectives Reid </h1>
 
-• ddsadds
+• completing user stories, and continuing the progress of some, 
+• Focusing on CSS, research
 
 
 
