@@ -20,19 +20,16 @@
 
 <h1> Objectives Nick </h1>
 
-• Completion of wiki content, including a detailed plan and emphasis on the steps taken to complete the minimum viable product, for the last two scrums.  
+• Diligently completing the wiki content, including a detailed plan and emphasis on the steps taken to complete the minimum viable product, for the last two scrums. In addition, include information on changes made to the design/features of the website, including justifying statements.
 
-• Burndown chart
+• Update burndown chart after each this scrum, in order to mark down the progress made after each scrum, and which user stories still must be completed.
 
-• Presentation
-
-• Troubleshoot/Bug fixing
+• Researching various CSS aspects to improve the aesthetics of our website, and then implementing them with the combined collaborative effort of Reid and me, to be time-efficient, while using our most valuable resource. Test for any significant bugs/glitches which cause catastrophic errors, and access the console to correct them.
 
 <h1> Objectives Reid </h1>
 
-• completing user stories, and continuing the progress of some, 
-• Focusing on CSS, research
+• Begin completing user stories #X & #Y, to fully maximize the features and functionality of our product when the sprint has concluded. By completing more user stories, our product will become increasingly more compelling, and will, therefore, interest more investors and companies.
 
-
+•
 
 
