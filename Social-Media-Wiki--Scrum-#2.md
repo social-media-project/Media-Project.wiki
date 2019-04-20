@@ -43,6 +43,4 @@ Reid: As the primary coder, Reid is tasked with completing user stories consiste
 
 <h2> Changes Made to the Design </h2>
 
-During this scrum, Reid and I collectively decided to remove some users stories from this sprint, and add them to 
-
-
+During this scrum, Reid and I collectively decided to remove some users stories from this sprint(#7, #8, #9), and transfer them to our second sprint. We both believed that the first sprint must be dedicated primarily to the CSS aspect of the product, which will lay the foundation for the addition of functional components. With a limited amount of time, six scrums, and complications with attendance and trips, it is not possible to comprehensively complete our user stories in the first sprint. In addition, the code and algorithms needed for some features are extremely complicated and may need more time to fully implement, create and understand. Furthermore, user stories, such as private/direct messaging may be removed completely as it may require skills and knowledge we do not currently possess.
