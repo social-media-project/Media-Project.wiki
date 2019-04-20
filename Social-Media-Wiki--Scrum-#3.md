@@ -16,11 +16,17 @@
 
 <h1> Objectives Nick </h1> 
 
-• Recording the progress and information about our product in the current scrum, into the wiki, to give a detailed account of the plan and steps taken. By keeping a descriptive account of which user stories were completed and contributed to the feature-rich product, students will have the ability to replicate the design process, and hopefully, create a product that is equally aesthetically pleasing and feature-rich.
+• Recording the progress and information about our product in the current scrum, into the wiki, to give a detailed account of the plan and steps taken. By keeping a descriptive account of which user stories were completed and contributed to the feature-rich product, students will have the ability to replicate the design process, and hopefully, create a product that is equally aesthetically pleasing and feature-rich. Update burndown chart, to check off the recently completed user stories.
 
 • Working with Reid to research and add CSS components, by not reinventing the wheel, but by borrowing ideas from existing social media websites, a hybrid website can be created, with multiple features added from different websites, including Facebook, Instagram, WeChat, etc.
 
-• Troubleshoot the product, fixing any bugs/glitches that interfere with the delightful user experience.
+• Troubleshoot the product, fixing any bugs/glitches that interfere with the user experience, and also involve customers and gain their feedback to produce the most engaging product possible with their input and recommendations/advice. 
+
+<h1> Objectives Reid <h1>
+
+•
+
+
 
 
 
