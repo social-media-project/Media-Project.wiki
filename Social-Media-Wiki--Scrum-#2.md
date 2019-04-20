@@ -34,12 +34,13 @@
 
 • Troubleshoot/bug-fix, to implement as many user stories as possible, and continue progressing forward so the website is feature-rich, with multiple components which interest possible buyers. 
 
-Who Does What?
+<h1>Who Does What?</h1>
 
 Nick: Complete Wiki, including scrum content, objectives, progress review, objectives, etc. In addition, research the manner in which to complete specific user stories, including the majority of the features/HTML components. Troubleshoot the current bugs/errors found in the code to fix blocking issues, and increase productivity rates. Update burndown chart when user stories have been completed, to keep track of our progress in each sprint. 
 
-Reid: As the primary coder, Reid is tasked with completing user stories consistently through each scrum. He has made tremendous progress as his code and website appear significantly different and modernized when compared to Mr. Hoel's code, a testament to his productivity and hard-work in the classroom, but also at home. Troubleshooting/bug-fixing comes naturally, and Reid has become efficient and 
+Reid: As the primary coder, Reid is tasked with completing user stories consistently through each scrum. He has made tremendous progress as his code and website appear significantly different and modernized when compared to Mr. Hoel's code, a testament to his productivity and hard-work in the classroom, but also at home. Troubleshooting/bug-fixing comes naturally, and Reid has become efficient with identifying his errors and correcting them quickly and transition into another task.
 
 
+<h2> Changes Made to the Design </h2>
 
 
