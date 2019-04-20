@@ -30,6 +30,16 @@
 
 • Begin completing user stories #X & #Y, to fully maximize the features and functionality of our product when the sprint has concluded. By completing more user stories, our product will become increasingly more compelling, and will, therefore, interest more investors and companies.
 
-•
+• Continue working on CSS, making the product aesthetically pleasing, and modernized with an organized structure with respect to posts/images, while also adding fundamental aspects such as a navigation bar, login screen, and the styling of certain buttons/texts. 
+
+• Troubleshoot/bug-fix, to implement as many user stories as possible, and continue progressing forward so the website is feature-rich, with multiple components which interest possible buyers. 
+
+Who Does What?
+
+Nick: Complete Wiki, including scrum content, objectives, progress review, objectives, etc. In addition, research the manner in which to complete specific user stories, including the majority of the features/HTML components. Troubleshoot the current bugs/errors found in the code to fix blocking issues, and increase productivity rates. Update burndown chart when user stories have been completed, to keep track of our progress in each sprint. 
+
+Reid: As the primary coder, Reid is tasked with completing user stories consistently through each scrum. He has made tremendous progress as his code and website appear significantly different and modernized when compared to Mr. Hoel's code, a testament to his productivity and hard-work in the classroom, but also at home. Troubleshooting/bug-fixing comes naturally, and Reid has become efficient and 
+
+
 
 
