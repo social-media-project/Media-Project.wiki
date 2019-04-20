@@ -28,7 +28,7 @@
 
 <h1> Objectives Reid </h1>
 
-• Begin completing user stories #X & #Y, to fully maximize the features and functionality of our product when the sprint has concluded. By completing more user stories, our product will become increasingly more compelling, and will, therefore, interest more investors and companies.
+• Begin completing user stories #2 & #3, to fully maximize the features and functionality of our product when the sprint has concluded. By completing more user stories, our product will become increasingly more compelling, and will, therefore, interest more investors and companies.
 
 • Continue working on CSS, making the product aesthetically pleasing, and modernized with an organized structure with respect to posts/images, while also adding fundamental aspects such as a navigation bar, login screen, and the styling of certain buttons/texts. 
 
