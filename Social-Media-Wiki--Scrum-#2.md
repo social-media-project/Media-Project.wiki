@@ -43,4 +43,6 @@ Reid: As the primary coder, Reid is tasked with completing user stories consiste
 
 <h2> Changes Made to the Design </h2>
 
+During this scrum, Reid and I collectively decided to remove some users stories from this sprint, and add them to 
+
 
