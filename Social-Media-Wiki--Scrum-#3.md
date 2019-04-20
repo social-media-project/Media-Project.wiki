@@ -24,7 +24,16 @@
 
 <h1> Objectives Reid <h1>
 
-•
+• Complete User Stories #6, and #4, involving the addition of customized profiles containing specific information about a user, and a like button to show your appreciation and admiration for a certain tweet. Implementing a like button would motivate users to post more frequently, in order to gain attention, making the website addictive. The addition also allows users to see their diverse audience, men, women, athletes, students, etc. With this information, a user can model their posts around their audience's wants and needs and increase their audience, knowing their demographic and interests.
+
+• Troubleshoot program and code, to ensure user stories can be completed in the next scrum, and implement/respond to feedback given by peers and potential customers to cater to their wants and needs. With enough customer-involvement, the product will be their ideal social media platform.
+
+<h1> Who Does What? </h1>
+
+Nick: Completion of Wiki content, working with CSS components, including research and additions. Receiving feedback and constructive criticism from students and potential customers,
+
+
+Reid:
 
 
 
