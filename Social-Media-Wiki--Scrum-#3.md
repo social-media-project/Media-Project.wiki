@@ -22,7 +22,7 @@
 
 • Troubleshoot the product, fixing any bugs/glitches that interfere with the user experience, and also involve customers and gain their feedback to produce the most engaging product possible with their input and recommendations/advice. 
 
-<h1> Objectives Reid <h1>
+<h1> Objectives Reid </h1>
 
 • Complete User Stories #6, and #4, involving the addition of customized profiles containing specific information about a user, and a like button to show your appreciation and admiration for a certain tweet. Implementing a like button would motivate users to post more frequently, in order to gain attention, making the website addictive. The addition also allows users to see their diverse audience, men, women, athletes, students, etc. With this information, a user can model their posts around their audience's wants and needs and increase their audience, knowing their demographic and interests.
 
