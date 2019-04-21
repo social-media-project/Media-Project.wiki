@@ -30,10 +30,14 @@
 
 <h1> Who Does What? </h1>
 
-Nick: Completion of Wiki content, working with CSS components, including research and additions. Receiving feedback and constructive criticism from students and potential customers,
+Nick: Detailed completion of Wiki content, working with CSS components, including research and additions. Receiving feedback and constructive criticism from students and potential customers, and using their criticism to remodel our product to achieve their standards. Keep up to date with the user story completion throughout the sprint, and each scrum, with the consistent modifying of the burndown chart.
 
 
-Reid:
+Reid: Completing User Stories, for the next scrum, specifically #4, and #6, to fully maximize the time we have left, Reid should also look into #5, and revisit it. Researching and implementing the CSS ideas and concepts Nick suggests would be beneficial, and improve the aesthetics of our website. Troubleshooting and bug-fixing to test the feature's functionality and check for shortcomings is mandatory and will be performed during and after new code has been added.
+
+<h2>Changes Made To Design: Addition of a User Story </h2>
+
+
 
 
 
