@@ -18,8 +18,9 @@ User Story #6: As a kind person, I need a method to display my admiration for a 
 
 User Story #10: As someone who wants to easily navigate the social media website, I need some kind of menu or navigation bar, that will escort you to a home page, your profile, or your alerts/messages, so I can keep up to date with everything pertaining to me, but also efficiently use my time on the site.
 
-User Story #11: As someone who is only interested by certain categories and subjects, I need a way of indicating my interests, and then receiving news about those few selected topics, and then receive information based on their posts, so I can constantly be informed of dates, events, and times.
+User Story #11: As someone who is only interested in certain categories and subjects, I need a way of indicating my interests, and then receiving news about those few selected topics, and then receive information based on their posts, so I can constantly be informed of dates, events, and times.
 
+User Story #12: As a busy person, I need an efficient mechanism to access the top of a page to create a new post, or navigate to other areas of the sit, so that I will not have to scroll up through many posts to complete a simple task.
 <h2> Transferred to next Sprint </h2>
 
 User Story #7: As a very social person, I need a messaging function, so that I can easily communicate with someone else quickly and efficiently while browsing the social media website. As the name suggests, this is a "social," media website, so having the ability to interact with other users will be essential in guaranteeing its overall success and ease of use.
