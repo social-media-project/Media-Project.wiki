@@ -21,10 +21,10 @@ User Story #10: As someone who wants to easily navigate the social media website
 User Story #11: As someone who is only interested by certain categories and subjects, I need a way of indicating my interests, and then receiving news about those few selected topics, and then receive information based on their posts, so I can constantly be informed of dates, events, and times.
 
 <h2> Transferred to next Sprint </h2>
-User Story #7: As a very social person, I need a messaging function, so that I can easily communicate with someone else quickly and efficiently while browsing the social media website. As the name suggests, this is a "social," media website, so having the ability to interact with other users will be essential in guaranteeing its overall success and ease of use.
 
+User Story #7: As a very social person, I need a messaging function, so that I can easily communicate with someone else quickly and efficiently while browsing the social media website. As the name suggests, this is a "social," media website, so having the ability to interact with other users will be essential in guaranteeing its overall success and ease of use.
 
 User Story #8: As a private person, I need the ability for only certain people to view my profile, tweets, and photos, to maintain a life only known to those close to me, so that I can keep certain information known to only those in my inner circle, and not the general public.
 
-User Story #9: As a news reporter, I need a "What's Trending," section to keep up to date with current events, so I can be punctual when reporting the news. This section would also inspire people to spread awareness about a cetain topic, or make an issue increasingly more prevalent in multiple communities, as a form of social media, it's success can be judged on it's ability for information to spread effectively.
+User Story #9: As a news reporter, I need a "What's Trending," section to keep up to date with current events, so I can be punctual when reporting the news. This section would also inspire people to spread awareness about a certain topic, or make an issue increasingly more prevalent in multiple communities, as a form of social media, it's a success can be judged on its ability for information to spread effectively.
 
