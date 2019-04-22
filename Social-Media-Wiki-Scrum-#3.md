@@ -35,11 +35,9 @@ Nick: Detailed completion of Wiki content, working with CSS components, includin
 
 Reid: Completing User Stories, for the next scrum, specifically #4, and #6, to fully maximize the time we have left, Reid should also look into #5, and revisit it. Researching and implementing the CSS ideas and concepts Nick suggests would be beneficial, and improve the aesthetics of our website. Troubleshooting and bug-fixing to test the feature's functionality and check for shortcomings is mandatory and will be performed during and after new code has been added.
 
-<h2>Changes Made To Design: Addition of a User Story </h2>
+<h2> Changes Made To Design: Addition of a User Story </h2>
 
-
-
-
+An additional user story has been added, to enable a user to have the ability to swiftly access the top of the website, after scrolling through many posts, instead of physically scrolling upwards for millenniums. A simple button will be extremely convenient and creates a more efficient method to code future user stories that deal with the ordering of posts in chronological order. The full details of this user story can be found in the sprint backlog
 
 
 
