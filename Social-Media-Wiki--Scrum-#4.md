@@ -4,9 +4,17 @@
 
 • User Story #4 and #6 have been completed
 
+<h1> Blocking Issues </h1>
+
+• There is an issue with the tweets, and the user's ability to view them, sometimes it is not possible to scroll down and see the tweets from various people. The tweets may show up, but only after some time. This is currently being worked on.
+
 <h1> Objectives Nick </h1>
 
-• Completion of wiki content, including removed/added user stories, and scrum content documenting our progress. Burndown chart 
+• Completion of wiki content, including justification of removed/added user stories, and scrum content documenting our progress. Burndown chart needs to be updated, with the past user stories that have been completed. 
+
+• Continuing researching CSS aspects, specifically small features that will add to the aesthetics of the website, helping Reid with the construction of the website, so he can focus his time on the javascript, and the complicated functionality he needs to implement. This strategy makes good use of our time and assures a modern and revolutionary website design.
+
+• Troubleshoot/bug-fix to save time during the next time, so Reid can hit the ground running and start working on new user stories straight away, and not on errors in other parts of the code that may collide and interfere with new code.
 
 <h1> Objectives Reid </h1>
 
