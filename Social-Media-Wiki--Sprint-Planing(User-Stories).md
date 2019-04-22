@@ -16,14 +16,14 @@ User Story #5: As a highly narcissistic individual, I require the ability to com
 
 User Story #6: As a kind person, I need a method to display my admiration for a tweet, through a button, which will alert the user if I have liked, a comment, tweet or photo, giving them my personal praise. This will be implemented to provide users with the motivation to post frequently and build larger networks of people with interesting and thought-provoking tweets. 
 
+User Story #10: As someone who wants to easily navigate the social media website, I need some kind of menu or navigation bar, that will escort you to a home page, your profile, or your alerts/messages, so I can keep up to date with everything pertaining to me, but also efficiently use my time on the site.
+
+User Story #11: As someone who is only interested by certain categories and subjects, I need a way of indicating my interests, and then receiving news about those few selected topics, and then receive information based on their posts, so I can constantly be informed of dates, events, and times.
+
+<h2> Transferred to next Sprint </h2>
 User Story #7: As a very social person, I need a messaging function, so that I can easily communicate with someone else quickly and efficiently while browsing the social media website. As the name suggests, this is a "social," media website, so having the ability to interact with other users will be essential in guaranteeing its overall success and ease of use.
 
 User Story #8: As a private person, I need the ability for only certain people to view my profile, tweets, and photos, to maintain a life only known to those close to me, so that I can keep certain information known to only those in my inner circle, and not the general public.
 
 User Story #9: As a news reporter, I need a "What's Trending," section to keep up to date with current events, so I can be punctual when reporting the news. This section would also inspire people to spread awareness about a cetain topic, or make an issue increasingly more prevalent in multiple communities, as a form of social media, it's success can be judged on it's ability for information to spread effectively.
-
-User Story #10: As someone who wants to easily navigate the social media website, I need some kind of menu or navigation bar, that will escort you to a home page, your profile, or your alerts/messages, so I can keep up to date with everything pertaining to me, but also efficiently use my time on the site.
-
-User Story #11: As someone who is only interested by certain categories and subjects, I need a way of indicating my interests, and then receiving news about those few selected topics, and then receive information based on their posts, so I can constantly be informed of dates, events, and times.
-
 
