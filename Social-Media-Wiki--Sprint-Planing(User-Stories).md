@@ -14,9 +14,9 @@ User Story #3: As someone who loves keeping up to date with my friends' newest p
 
  User Story #4: As a person who is interested in business opportunities including internships and full-time jobs, I need to have the ability to view  a customized profile regarding information about each user, so that I can build new and everlasting relationships online, and hopefully gain the necessary skills and tools to significantly benefit my future. This involves creating sections, or tabs of information about each user.
 
-User Story #5: As a highly narcissistic individual, I require the ability to comment on the website and leave suggestions, so that I can post an important opinion that is viewable by the developers. I also need this functionality in order to broadcast my ideas and advertise myself and be noticed for my work, as a pubic space to post messages.
+User Story #5: As a highly narcissistic individual, I require the ability to comment on the website and leave suggestions, so that I can post an important opinion that is viewable by the developers. I also need this functionality in order to broadcast my ideas and advertise myself and be noticed for my work, as a public space to post messages.
 
-User Story #6: As a kind person, I need a method to display my admiration for a tweet, through a button, which will alert the user if I have liked, a comment, tweet or photo, giving them my personal praise. This will be implemented to provide users with the motivation to post frequently and build larger networks of people with interesting and thought-provoking tweets. 
+User Story #6: User Story #6: As a person who often forgets their avatar/profile picture, and potentially the account their logged in as, I need a profile containing the correct email address linked to the account currently in use, the related profile picture, and a username, so that I can rest assured I am tweeting/commenting with the correct account.
 
 <h3> D </h3>User Story #10: As someone who wants to easily navigate the social media website, I need some kind of menu or navigation bar, that will escort you to a home page, your profile, or your alerts/messages, so I can keep up to date with everything pertaining to me, but also efficiently use my time on the site.
 
