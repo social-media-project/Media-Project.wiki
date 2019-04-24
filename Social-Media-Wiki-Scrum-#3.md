@@ -24,7 +24,7 @@
 
 <h1> Objectives Reid </h1>
 
-• Complete User Stories #6, and #4, involving the addition of customized profiles containing specific information about a user, and a like button to show your appreciation and admiration for a certain tweet. Implementing a like button would motivate users to post more frequently, in order to gain attention, making the website addictive. The addition also allows users to see their diverse audience, men, women, athletes, students, etc. With this information, a user can model their posts around their audience's wants and needs and increase their audience, knowing their demographic and interests.
+• Complete User Stories #6, and #4, involving the addition of customized profiles containing specific information about a user, so more people can be informed of the general information surrounding their education, interests, and personality. This customized profile may have the potential to encourage users to reach out to one another, if they have a common goal/interest, and spark a long-lasting relationship. The other user story is for convenience, to facilitate the process of making sure you are signed in or are using the right email.
 
 • Troubleshoot program and code, to ensure user stories can be completed in the next scrum, and implement/respond to feedback given by peers and potential customers to cater to their wants and needs. With enough customer-involvement, the product will be their ideal social media platform.
 
@@ -37,7 +37,7 @@ Reid: Completing User Stories, for the next scrum, specifically #4, and #6, to f
 
 <h2> Changes Made To Design: Addition of a User Story </h2>
 
-An additional user story has been added, to enable a user to have the ability to swiftly access the top of the website, after scrolling through many posts, instead of physically scrolling upwards for millenniums. A simple button will be extremely convenient and creates a more efficient method to code future user stories that deal with the ordering of posts in chronological order. The full details of this user story can be found in the sprint backlog
+An additional user story has been added #11, to enable a user to have the ability to swiftly access the top of the website, after scrolling through many posts, instead of physically scrolling upwards for millenniums. A simple button will be extremely convenient and creates a more efficient method to code future user stories that deal with the ordering of posts in chronological order. The full details of this user story can be found in the sprint backlog
 
 
 
