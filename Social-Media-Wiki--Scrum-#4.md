@@ -2,7 +2,7 @@
 
 <h1> Review of Progress </h1>
 
-• User Story #4 and #6 have been completed
+• User Story #6 has been completed, with a light blue background
 
 <h1> Blocking Issues </h1>
 
