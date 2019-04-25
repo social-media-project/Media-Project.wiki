@@ -2,7 +2,11 @@
 
 <h1> Review of Progress </h1>
 
-• User Story #6 has been completed, with a light blue background
+• User Story #6 has been completed, with a light blue background encompassing the user details, that does not disappear when someone is scrolling down, but rather it remains prominent on the screen. User Story #4 has proven to be very complicated, and our standards for the user story are not time-permitting for this sprint, so it will be transferred to the next sprint.
+
+• Wiki Content has been uploaded, with the progress from each scrum added after the discussed topics of the standup meeting. Burndown Chart has been updated with several user stories already completed, but a few extra features will enhance the product.
+
+• Addition of User Story #11, allowing quick access to the top of the page and convenient user experience. This was justified in the previous scrum.
 
 <h1> Blocking Issues </h1>
 
@@ -18,10 +22,14 @@
 
 <h1> Objectives Reid </h1>
 
-• Complete the recently added user story, #11 and revisit user story #5, consulting other students/tutorials to quickly transcend the steep learning curve. User Story #5 might be transferred to the next sprint, while user story #12 is expected to be complete by the next scrum. With only two more scrums, very few user stories are still incomplete, as the pair look to finish the product, and make it available to the public. 
+• Complete the recently added user story, #11 and revisit user story #5, consulting other students/tutorials to quickly transcend the steep learning curve. User Story #5 might be transferred to the next sprint, while user story #11 is expected to be complete by the next scrum. With only two more scrums, very few user stories are still incomplete, as the pair look to finish the product, and make it available to the public. 
 
 • Troubleshoot/bug=fix the existing code, while trying to implement user stories on your localhost. Research any other features that will complement the website well, and add them. Begin preparing a compelling speech to deliver to the class and expose the greatness of our product. 
 
 <h1>Who Does What?</h1>
+
+Nick: Complete Wiki content, and updating the burndown chart, researching small CSS features, for example, button customization, hovering, and animations. Troubleshoot/fixing the code to prevent blocking issues, and making ill use of the limited time left in the sprint.
+
+Reid: Attempt to complete and implement user story #11 and #5, to comment on the website and a new feature that is prevalent among many social media platforms. AS always, troubleshooting and bug-fixing are mandatory and will must conduct to make good use of time.
 
 
