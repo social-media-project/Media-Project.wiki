@@ -6,7 +6,8 @@
 
 • Wiki Content, including the scrum wiki, have been updated fully, and a new user story has been added allowing a user to comment on a tweet/post, and state their opinion on a subject, or communicate an idea. Burndown chart has been updated, with an additional user story, and the previously completed user stories marked off. 
 
-• Code is comprehensively operational, 
+• Code is comprehensively operational, with no known errors and the ability to continue working on new user stories and completing the product.
+
 <h1> Objectives: Nick </h1>
 
 • Wiki content
