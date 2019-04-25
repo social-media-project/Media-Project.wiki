@@ -2,9 +2,11 @@
 
 <h1> Review of Progress </h1>
 
-• 
+• User Story #5 and #11 have been completed, with a top button added, performing the desired function, and a comment feature has been added to allow users to suggest, comment, and voice their opinion on the website design, to use their feedback and improve our product. This will be especially useful when the product is made public to our loyal customers.
 
+• Wiki Content, including the scrum wiki, have been updated fully, and a new user story has been added allowing a user to comment on a tweet/post, and state their opinion on a subject, or communicate an idea. Burndown chart has been updated, with an additional user story, and the previously completed user stories marked off. 
 
+• Code is comprehensively operational, 
 <h1> Objectives: Nick </h1>
 
 • Wiki content
