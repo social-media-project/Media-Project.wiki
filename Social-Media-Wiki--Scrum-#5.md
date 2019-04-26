@@ -16,11 +16,11 @@
 
 <h1> Objectives: Nick </h1>
 
-• Wiki content
+• Complete the wiki content, including the burndown chart, scrum wiki and new additions to the sprint backlog, so others will be able to follow our progress and replicate the steps to achieve a wonderful product. Update the burndown chart, with the addition of a user story, and marking the ones that have been completed.
 
-• Troubleshoot
+• Troubleshoot the code with Reid, inspecting the console, using our resources, while
 
-• Research any additional user stories/features
+• Research any additional user stories/features that may be added, insignificant changes that improve the aesthetics, or outward appearance of the product. Give detailed information to Reid concerning these additions, and examine if they are able to be completed within the allotted time.
 
 <h1> Objectives: Reid </h1>
 
