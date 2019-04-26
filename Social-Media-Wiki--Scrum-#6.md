@@ -2,7 +2,7 @@
 
 <h1> Review of Progress </h1>
 
-• User Story #12 and #3 have proven to be far too difficult to complete in the available time we have left, so they have been transferred to the next sprint, where we will hopefully be able to complete them and add new functionality to the website. 
+• User Story #12 and #3 have proven to be far too difficult to complete in the available time we have left, so they have been transferred and marked as incomplete to the next sprint, where we will hopefully be able to complete them and add new functionality to the website. 
 
 • Burndown chart has been updated fully, with only two user stories still not completed, which are the ones mentioned above. The wiki content has also been fully updated, with a sprint retrospective and burndown chart added.
 
@@ -23,5 +23,7 @@
 
 <h1> Objectives: Reid </h1>
 
+• Troubleshoot code, testing for any shortcomings for features that have been completed, prepare the presentation on the awesomeness of our product.
 
+• Conduct some research on how to implement the user stories that have been transferred to the next sprint, to create more functionality, and features that are traits of a stand out social media website.
 
