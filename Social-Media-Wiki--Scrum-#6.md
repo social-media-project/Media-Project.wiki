@@ -15,7 +15,13 @@
 
 <h1> Objectives: Nick </h1>
 
-• Troubleshooting 
+• Troubleshooting the code, looking for any final errors before presenting our product to potential buyers, who are looking to invest their money into a coherent project.
 
+• Contact Reid, to prepare a compelling presentation, and display our hard-work and progress over the last six scrums, working diligently to create the new Facebook or the basis of it. Update wiki content for the last scrum, adding the burndown chart, and sprint retrospective.
+
+• Prepare to present our great use of time and productive scrums that lead to our product, with detailed plans from each scrum.
 
 <h1> Objectives: Reid </h1>
+
+
+
