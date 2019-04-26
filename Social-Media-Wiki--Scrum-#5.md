@@ -10,7 +10,7 @@
 
 <h1> Blocking Issues </h1>
 
-• 
+• No blocking issues have been found thanks to our extensive troubleshooting and bug fixing, which have enabled us to be more efficient.
 
 
 
@@ -37,3 +37,5 @@ Nick: Complete Wiki Content, progress review, objectives, etc. Extensively resea
 Reid: User Story completion #12 and #3, including troubleshooting and including CSS components to improve the aesthetics, the main focus of this Sprint. The features will be difficult to add and may be transferred over to the next sprint if not completed before the end of the sprint.
 
 <h1> Addition of a User Story </h1>
+
+A new user story has been added (#12), that will enable a user to comment on a post or tweet, instead of on the website. This was added to make the website more user interactive, with the potential for conversations to occur with this feature to lay the foundation of profound relationships. This may not be completed in time, but was just an idea.
