@@ -32,8 +32,8 @@
 
 <h1> Who Does What </h1>
 
-Nick:
+Nick: Complete Wiki Content, progress review, objectives, etc. Extensively research small CSS components to possibly implement, and update burndown chart to see the progression of how the first viable product was created through the six scrums. Troubleshoot code with Reid to make good use of our time.
 
-Reid:
+Reid: User Story completion #12 and #3, including troubleshooting and including CSS components to improve the aesthetics, the main focus of this Sprint. The features will be difficult to add and may be transferred over to the next sprint if not completed before the end of the sprint.
 
 <h1> Addition of a User Story </h1>
