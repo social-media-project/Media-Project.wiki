@@ -1,4 +1,4 @@
-<img src = 
+<img src = https://i.postimg.cc/rm4rTTCc/IMG-3110.jpg>
 
 <h1> Review of Progress </h1>
 
@@ -10,7 +10,7 @@
 
 <h1> Blocking Issues </h1>
 
-• No blocking issues were found.
+• Both members were absent on this day, for Norval and illness, so a makeup scrum must take place as soon as possible.
 
 
 <h1> Objectives: Nick </h1>
