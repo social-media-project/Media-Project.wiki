@@ -27,3 +27,7 @@
 
 • Conduct some research on how to implement the user stories that have been transferred to the next sprint, to create more functionality, and features that are traits of a stand out social media website.
 
+<h1> Who Does What </h1>
+
+Nick & Reid: Troubleshoot code, making sure no errors are found, be prepared to present the designing process and the product to the general public to gain feedback and improve on it. Immediately start researching how to implement the transferred/incomplete user stories that will make the website unique, and more realistic and practical for users. 
+
